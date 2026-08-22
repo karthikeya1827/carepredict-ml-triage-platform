@@ -1,0 +1,42 @@
+{
+  "model_type": "RandomForestClassifier",
+  "model_version": "1.0.0",
+  "accuracy": 0.9666666666666667,
+  "high_risk_recall": 0.9432624113475178,
+  "classes": [
+    "LOW",
+    "MEDIUM",
+    "HIGH"
+  ],
+  "confusion_matrix": [
+    [
+      88,
+      7,
+      1
+    ],
+    [
+      1,
+      359,
+      3
+    ],
+    [
+      1,
+      7,
+      133
+    ]
+  ],
+  "features": [
+    "age",
+    "heart_rate",
+    "systolic_bp",
+    "diastolic_bp",
+    "temperature",
+    "oxygen_saturation",
+    "respiratory_rate",
+    "chest_pain",
+    "shortness_of_breath",
+    "dizziness",
+    "confusion",
+    "fatigue"
+  ]
+}
